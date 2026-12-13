@@ -1,4 +1,3 @@
-
 <div align="center">
 
   <h1>Joel Pasapera</h1>
@@ -16,6 +15,13 @@
 </div>
 
 ---
+
+## 🤝 Open Source Contributions
+
+* **[Ghidra](https://github.com/NationalSecurityAgency/ghidra)** (NSA reverse-engineering framework): 3 fixes to processor specifications (ARM, AArch64, MSP430), merged for the upcoming 12.2.1 release. [View my commits](https://github.com/NationalSecurityAgency/ghidra/commits?author=JoelPasapera)
+
+---
+
 ## 🧠 Development Philosophy
 
 * **Local-First & Zero-Trust Privacy:** *"No uploads. No servers. No tracking"* (whenever possible). Prioritizing client-side execution, offline functionality, and absolute data privacy by keeping computations on the user's machine.
@@ -73,11 +79,6 @@
 #### 🔗 Find me
 
 [Portfolio](https://joelpasapera.github.io/) · [ORCID](https://orcid.org/0000-0003-3023-2147) · [MQL5](https://www.mql5.com/en/users/joel_pasapera)
-
----
-
-Open-source contributor to Ghidra (NSA): 3 fixes for processor specifications (ARM, AArch64, MSP430) integrated into version 12.2.1.
-[https://github.com/NationalSecurityAgency/ghidra/commits?author=JoelPasapera](https://github.com/NationalSecurityAgency/ghidra/commits?author=JoelPasapera) 
 
 ---
 
