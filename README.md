@@ -75,6 +75,10 @@
 [Portfolio](https://joelpasapera.github.io/) · [ORCID](https://orcid.org/0000-0003-3023-2147) · [MQL5](https://www.mql5.com/en/users/joel_pasapera)
 
 ---
+
+Open-source contributor to Ghidra (NSA): 3 fixes for processor specifications (ARM, AArch64, MSP430) integrated into version 12.2.1.
+[https://github.com/NationalSecurityAgency/ghidra/commits?author=JoelPasapera](https://github.com/NationalSecurityAgency/ghidra/commits?author=JoelPasapera) 
+
 <div align="center">
 
 *Engineered for performance, safety, and architectural clarity.*
